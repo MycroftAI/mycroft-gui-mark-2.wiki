@@ -6,4 +6,4 @@ The Wiki pages contain information relevant to the code only. For further inform
 
 ## Table of Contents
 
-- [Important Code Locations](#)
+- [Important Code Locations](../Important-Code-Locations) - pointers to key areas of the code base.
